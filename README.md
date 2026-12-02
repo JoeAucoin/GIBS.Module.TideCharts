@@ -21,15 +21,15 @@ GIBS.Module.TideCharts is an Oqtane/Blazor module that displays NOAA tide predic
 
 ### Prerequisites
 
-- Oqtane Framework 6.1.2+ (Blazor, .NET 9)
+- Oqtane Framework 11.0.0 and .NET 11 SDK
 - Access to NOAA Tides & Currents API (public)
 
 ### Installation
 
 1. **Build and Deploy:**
-   - Add the module project to your Oqtane solution.
-   - Build the solution.
-   - Deploy the output to your Oqtane site's `Modules` directory.
+   - Build the Client and Server projects against an existing `oqtane.framework` .NET 11 Debug build.
+   - The Package project post-build scripts deploy into `oqtane.framework`; do not run them if that checkout must remain unchanged.
+   - Install the release package on your Oqtane site.
 
 2. **Install the Module:**
    - Log in as Host/Admin.

@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
     <metadata>
         <id>$projectname$</id>
-        <version>1.0.1</version>
+        <version>11.0.0</version>
         <authors>GIBS</authors>
         <owners>GIBS</owners>
         <title>TideCharts</title>
@@ -15,9 +15,10 @@
         <tags>oqtane module</tags>
         <releaseNotes></releaseNotes>
         <summary></summary>
-        <dependencies>
-            <dependency id="Oqtane.Framework" version="6.1.2" />
-        </dependencies>
+        <packageTypes>
+            <packageType name="Dependency" />
+            <packageType name="Oqtane.Framework" version="11.0.0" />
+        </packageTypes>
     </metadata>
     <files>
         <file src="..\Client\bin\Release\$targetframework$\$ProjectName$.Client.Oqtane.dll" target="lib\$targetframework$" />
