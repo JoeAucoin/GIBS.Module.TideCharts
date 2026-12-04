@@ -10,7 +10,7 @@ GIBS.Module.TideCharts is an Oqtane/Blazor module that displays NOAA tide predic
 
 - **Station Selection:** Choose from a list of NOAA tide stations.
 - **Tide Predictions:** View high/low tide predictions for a configurable number of days.
-- **Interactive Charts:** Line and bar charts powered by Chart.js.
+- **Interactive Charts:** Line and bar charts powered by the bundled Chart.js 4.4.9 (no external Chart.js CDN required).
 - **Map Integration:** Station location displayed using Leaflet.js.
 - **Grid View:** Tabular display of tide events.
 - **Oqtane Integration:** Supports module permissions, settings, and multi-tenancy.

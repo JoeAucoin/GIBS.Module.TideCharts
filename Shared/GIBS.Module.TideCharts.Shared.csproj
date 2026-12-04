@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
-    <Version>11.0.0</Version>
+    <Version>11.0.1</Version>
     <Product>GIBS.Module.TideCharts</Product>
     <Authors>GIBS</Authors>
     <Company>GIBS</Company>

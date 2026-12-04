@@ -141,6 +141,7 @@
     {
         get
         {
+            string chartJsPath = ModulePath() + "chart.js";
             string leafletJsPath = ModulePath() + "leaflet.js";
             string moduleJsPath = ModulePath() + "Module.js";
             string leafletCSS = ModulePath() + "leaflet.css";
@@ -148,11 +149,11 @@
 
             return new List<Resource>
             {
-                 new Resource { ResourceType = ResourceType.Stylesheet, Url = leafletCSS } ,
-                  new Resource { ResourceType = ResourceType.Stylesheet, Url = moduleCSS },
-                new Resource { ResourceType = ResourceType.Script, Level = ResourceLevel.Site, Url = "https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js" },
-                new Resource { ResourceType = ResourceType.Script, Level = ResourceLevel.Site, Url = leafletJsPath },
-                new Resource { ResourceType = ResourceType.Script, Level = ResourceLevel.Site, Url = moduleJsPath,  Location = ResourceLocation.Body  }
+                new Resource { ResourceType = ResourceType.Stylesheet, Url = leafletCSS },
+                new Resource { ResourceType = ResourceType.Stylesheet, Url = moduleCSS },
+                new Resource { ResourceType = ResourceType.Script, Level = ResourceLevel.Module, Url = chartJsPath },
+                new Resource { ResourceType = ResourceType.Script, Level = ResourceLevel.Module, Url = leafletJsPath },
+                new Resource { ResourceType = ResourceType.Script, Level = ResourceLevel.Module, Url = moduleJsPath, Location = ResourceLocation.Body }
             };
         }
     }
@@ -274,12 +275,12 @@
 
     protected override async Task OnAfterRenderAsync(bool firstRender)
     {
-        
+
         await base.OnAfterRenderAsync(firstRender);
-        
-        if (_activeStation != null && _predictions != null && !_jsInitialized)
+
+        if (ScriptsLoaded && _activeStation != null && _predictions != null && !_jsInitialized)
         {
-            
+
             _jsInitialized = true; // Set flag to prevent re-running
             try
             {

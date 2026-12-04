@@ -3,7 +3,7 @@
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
     <AddRazorSupportForMvc>true</AddRazorSupportForMvc>
-    <Version>11.0.0</Version>
+    <Version>11.0.1</Version>
     <Product>GIBS.Module.TideCharts</Product>
     <Authors>GIBS</Authors>
     <Company>GIBS</Company>
@@ -16,10 +16,6 @@
   <ItemGroup>
     <Content Remove="wwwroot\_content\**\*.*" />
     <None Include="wwwroot\_content\**\*.*" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <None Include="GIBS.Module.NavigationHelper.Server.csproj" />
   </ItemGroup>
 
   <ItemGroup>
